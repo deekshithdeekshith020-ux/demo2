@@ -2,4 +2,5 @@
 trial
 this is my first repository
 <b>
-author- deekshith (student)
+Author - deekshith 
+everything is fine nothing to worry- by deekshith
